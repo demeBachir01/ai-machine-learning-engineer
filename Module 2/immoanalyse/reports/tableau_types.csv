@@ -1,0 +1,46 @@
+source,champ,type attendu,type réel,écart,action
+agence,id,texte,str:640,aucun,conforme
+agence,date,date,str:640,oui,"convertir : corrige=298, echec=0, absent=0"
+agence,type_transaction,catégorie,colonne absente,structurel,"manquant structurel (déduit ou ignoré, comp 3)"
+agence,categorie,catégorie,str:640,casse/variantes,normaliser (comp 3)
+agence,region,catégorie,str:640,casse/variantes,normaliser (comp 3)
+agence,commune,catégorie,str:640,casse/variantes,normaliser (comp 3)
+agence,prix,numérique,int:640,aucun,conforme
+agence,surface,numérique,float:640,aucun,conforme
+agence,statut,catégorie,str:640,casse/variantes,normaliser (comp 3)
+historique,id,texte,str:528,aucun,conforme
+historique,date,date,str:528,oui,"convertir : corrige=215, echec=0, absent=0"
+historique,type_transaction,catégorie,colonne absente,structurel,"manquant structurel (déduit ou ignoré, comp 3)"
+historique,categorie,catégorie,str:528,casse/variantes,normaliser (comp 3)
+historique,region,catégorie,str:528,casse/variantes,normaliser (comp 3)
+historique,commune,catégorie,str:520,casse/variantes,normaliser (comp 3)
+historique,prix,numérique,str:518,oui,"convertir : corrige=72, echec=0, absent=10"
+historique,surface,numérique,str:528,oui,"convertir : corrige=50, echec=0, absent=0"
+historique,statut,catégorie,colonne absente,structurel,"manquant structurel (déduit ou ignoré, comp 3)"
+notaires,id,texte,str:410,aucun,conforme
+notaires,date,date,str:410,oui,"convertir : corrige=0, echec=6, absent=0"
+notaires,type_transaction,catégorie,colonne absente,structurel,"manquant structurel (déduit ou ignoré, comp 3)"
+notaires,categorie,catégorie,str:410,casse/variantes,normaliser (comp 3)
+notaires,region,catégorie,str:410,casse/variantes,normaliser (comp 3)
+notaires,commune,catégorie,str:410,casse/variantes,normaliser (comp 3)
+notaires,prix,numérique,str:396,oui,"convertir : corrige=0, echec=0, absent=14"
+notaires,surface,numérique,str:410,aucun,conforme
+notaires,statut,catégorie,str:410,casse/variantes,normaliser (comp 3)
+particuliers,id,texte,str:731,aucun,conforme
+particuliers,date,date,str:731,oui,"convertir : corrige=446, echec=0, absent=0"
+particuliers,type_transaction,catégorie,str:731,casse/variantes,normaliser (comp 3)
+particuliers,categorie,catégorie,str:731,casse/variantes,normaliser (comp 3)
+particuliers,region,catégorie,str:731,casse/variantes,normaliser (comp 3)
+particuliers,commune,catégorie,str:731,casse/variantes,normaliser (comp 3)
+particuliers,prix,numérique,"int:663, str:7",oui,"convertir : corrige=5, echec=2, absent=61"
+particuliers,surface,numérique,"float:652, str:4",oui,"convertir : corrige=0, echec=4, absent=75"
+particuliers,statut,catégorie,str:731,casse/variantes,normaliser (comp 3)
+plateforme,id,texte,str:875,aucun,conforme
+plateforme,date,date,str:875,aucun,conforme
+plateforme,type_transaction,catégorie,str:875,casse/variantes,normaliser (comp 3)
+plateforme,categorie,catégorie,str:875,casse/variantes,normaliser (comp 3)
+plateforme,region,catégorie,str:875,casse/variantes,normaliser (comp 3)
+plateforme,commune,catégorie,str:875,casse/variantes,normaliser (comp 3)
+plateforme,prix,numérique,str:875,oui,"convertir : corrige=65, echec=6, absent=0"
+plateforme,surface,numérique,str:870,oui,"convertir : corrige=29, echec=0, absent=5"
+plateforme,statut,catégorie,str:875,casse/variantes,normaliser (comp 3)

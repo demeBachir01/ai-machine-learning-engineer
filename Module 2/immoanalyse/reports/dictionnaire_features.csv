@@ -1,0 +1,14 @@
+variable,type,origine / construction,transformation,disponible à la prédiction,risque de fuite,décision,gain R² intra-type (CV train),justification
+categorie,catégorielle (7),"toutes sources, normalisée (synonymes, casse)",SimpleImputer(mode) + OneHotEncoder(handle_unknown='ignore'),oui,non,RETENUE,baseline,variable principale : 74 % de la variance de log(prix) des ventes
+type_transaction,binaire,"explicite (particuliers, plateforme) ou déduite (agence : statut ; historique, notaires : ventes)",SimpleImputer(mode) + OneHotEncoder(drop='if_binary'),oui,non,RETENUE,baseline,explique 82 % de la variance de log(prix) : loyer mensuel ≠ prix de vente
+region,catégorielle (14),"toutes sources, mojibake réparé via le référentiel",SimpleImputer(mode) + OneHotEncoder(handle_unknown='ignore'),oui,non,"RETENUE (neutre, sens métier)",-0.0003,"gain ≈ 0 ; gardée pour son sens métier, à réévaluer"
+surface,numérique,"toutes sources, virgule décimale et texte convertis",SimpleImputer(médiane) -> log1p -> RobustScaler,oui,non,"RETENUE (neutre, sens métier)",-0.0005,"lien global porté par la catégorie (|ρ| intra-catégorie ≈ 0,06) ; gardée pour son sens métier, à réévaluer"
+categorie_x_type,catégorielle (interaction),construite : categorie|type_transaction,SimpleImputer(mode) + OneHotEncoder(handle_unknown='ignore'),oui,non,RETENUE,+0.0163,l'écart loyer/vente dépend de la catégorie (conséquence de la décision de garder ventes et locations)
+"annee, mois (candidate « date »)",numériques,extraites de date,StandardScaler (si retenues),oui,non,EXCLUE,-0.0002,"aucune tendance (Mann-Kendall p = 0.71), pas de saisonnalité mesurable"
+distance_dakar_km,numérique,haversine entre le centre de la région et Dakar,StandardScaler (si retenue),oui,non,EXCLUE,-0.0001,redondante avec region (une valeur par région)
+commune,catégorielle (46),"toutes sources, mojibake réparé",—,oui,non,EXCLUE,-0.0080,"gain mesuré négatif : bruit (plus de la moitié des modalités < 10 lignes), imbriquée dans region"
+statut,catégorielle,"harmonisée (Vendu, Loué…)",—,NON (postérieur),oui (types 2 et 4),EXCLUE,+0.0016,fuite type 2 : issue de l'annonce ; 100 % vide pour historique
+source,catégorielle (5),ajoutée à la concaténation,—,non pertinent,oui (type 4),EXCLUE,-0.0005,identifiant de flux : exclue par principe (gain mesuré ≈ 0)
+prix_m2,numérique,prix / surface,—,NON (prix inconnu),OUI (type 1),REJETÉE,+0.1367 (log),contient la cible ; R² global 0.978 avec le log
+ratio_prix_fourchette,numérique,prix / prix_max de la catégorie,—,NON (prix inconnu),OUI (type 1),REJETÉE,+0.2690 (log),contient la cible ; R² = 1.0000 avec le log
+"quartier, description, date_expiration, devise",diverses,plateforme uniquement,—,—,oui (type 4),RETIRÉES à la concaténation,—,colonnes d'une seule source : révèlent le flux

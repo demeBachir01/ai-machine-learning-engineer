@@ -1,0 +1,6 @@
+candidate,R² CV global,gain global,R² intra-type,gain intra-type,sens métier,décision
+region,0.9531,0.0008,0.7306,-0.0003,fort,"GARDER (neutre, sens métier fort)"
+surface,0.9523,-0.0,0.7305,-0.0005,fort,"GARDER (neutre, sens métier fort)"
+date (annee + mois),0.9523,-0.0001,0.7308,-0.0002,faible,"EXCLURE (neutre, sens métier insuffisant)"
+distance_dakar_km,0.9525,0.0002,0.7309,-0.0001,faible (redondante avec region),"EXCLURE (neutre, sens métier insuffisant)"
+categorie_x_type,0.9531,0.0008,0.7473,0.0163,moyen,GARDER

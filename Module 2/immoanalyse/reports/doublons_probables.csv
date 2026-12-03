@@ -1,0 +1,13 @@
+cle,source,id,commune,categorie,surface,prix,date,avertissements
+Bounkiling|Studio|vente|41.0,agence,AGT-01042,Bounkiling,Studio,41.0,21681000.0,2020-01-31,doublon_probable_inter_sources
+Bounkiling|Studio|vente|41.0,particuliers,PRT-02173,Bounkiling,Studio,41.0,24122000.0,2025-09-26,doublon_probable_inter_sources
+Joal-Fadiouth|Appartement|vente|123.7,agence,AGT-00963,Joal-Fadiouth,Appartement,123.7,27722000.0,2021-07-02,doublon_probable_inter_sources
+Joal-Fadiouth|Appartement|vente|123.7,particuliers,PRT-01604,Joal-Fadiouth,Appartement,123.7,30452000.0,2022-12-20,doublon_probable_inter_sources
+Joal-Fadiouth|Appartement|vente|58.1,agence,AGT-01195,Joal-Fadiouth,Appartement,58.1,47508000.0,2024-11-16,doublon_probable_inter_sources;conflit_prix_inter_sources
+Joal-Fadiouth|Appartement|vente|58.1,particuliers,PRT-02151,Joal-Fadiouth,Appartement,58.1,118235000.0,2025-11-07,doublon_probable_inter_sources;conflit_prix_inter_sources
+Koungheul|Maison|vente|243.5,notaires,NOT-02269,Koungheul,Maison,243.5,66566000.0,2020-11-23,doublon_probable_inter_sources;conflit_prix_inter_sources
+Koungheul|Maison|vente|243.5,particuliers,PRT-01967,Koungheul,Maison,243.5,50875000.0,2019-07-10,doublon_probable_inter_sources;conflit_prix_inter_sources
+Thiès|Appartement|vente|168.0,agence,AGT-01098,Thiès,Appartement,168.0,64976000.0,2023-05-19,doublon_probable_inter_sources;conflit_prix_inter_sources
+Thiès|Appartement|vente|168.0,notaires,NOT-02557,Thiès,Appartement,168.0,121510000.0,2020-09-07,prix_hors_fourchette_categorie;doublon_probable_inter_sources;conflit_prix_inter_sources
+Vélingara|Appartement|vente|158.7,agence,AGT-01179,Vélingara,Appartement,158.7,114867000.0,2020-07-22,doublon_probable_inter_sources
+Vélingara|Appartement|vente|158.7,historique,HIS-0071,Vélingara,Appartement,158.7,115100000.0,2018-02-27,doublon_probable_inter_sources

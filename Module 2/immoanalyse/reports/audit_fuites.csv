@@ -1,0 +1,11 @@
+variable,calculable à la publication,type 1 (contient prix),type 2 (postérieure),type 3 (fit global),type 4 (révèle source),verdict
+categorie,oui,non,non,non (fit train),non,GARDÉE
+type_transaction,oui,non,non,non (fit train),"partiel : historique/notaires = ventes seulement (propriété du marché, pas un artefact)",GARDÉE
+region,oui,non,non,non (fit train),non,"GARDÉE (neutre, sens métier)"
+"surface (log1p, RobustScaler)",oui,non,non,non (fit train),non (aucun manque restant),"GARDÉE (neutre, sens métier)"
+categorie_x_type,oui,non,non,non (fit train),non,"GARDÉE (+0,016)"
+statut,NON,non,OUI,—,oui (historique 100 % vide),EXCLUE (types 2 et 4)
+source,oui,non,non,—,OUI (identifiant de flux),EXCLUE (type 4)
+prix_m2 / ratio_prix_fourchette,non (prix inconnu),OUI,—,—,—,REJETÉES (type 1)
+"quartier, description, date_expiration",—,non,date_expiration : oui,—,OUI (une seule source),RETIRÉES avant concaténation (type 4)
+indicateur_manquant_surface,oui,non,non,—,OUI (94 % des manques dans particuliers),NON CRÉÉ (type 4)

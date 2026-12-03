@@ -1,0 +1,14 @@
+indicateur,avant nettoyage,après (donnees_propres.csv)
+Prix manquants ou non numériques,93.0,0.0
+Surfaces manquantes ou non numériques,84.0,0.0
+Prix ou surface ≤ 0,9.0,0.0
+Dates impossibles,6.0,0.0
+Dates futures (> 2026-01-15),5.0,0.0
+Ventes hors fourchette de leur catégorie,80.0,0.0
+Doublons d'ID,15.0,0.0
+Caractères � dans région/commune,259.0,0.0
+Libellés de catégorie distincts,15.0,7.0
+Libellés de région distincts,17.0,14.0
+Libellés de commune distincts,68.0,46.0
+Lignes mises en quarantaine (isolées),0.0,186.0
+Taux de lignes entièrement conformes (%),54.7,90.7
