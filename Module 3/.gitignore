@@ -1,0 +1,46 @@
+# ===== .gitignore du Module 3 (chemins relatifs à "Module 3/") =====
+
+# --- Données brutes et transformées : plusieurs Go, régénérables ---
+/data/
+
+# --- Modèles entraînés : on ignore tout sauf les petits JSON de paramètres ---
+# (écrire "models/*" et non "models/", sinon l'exception ci-dessous ne fonctionne pas)
+/models/*
+!/models/*.json
+
+# --- Environnements Python ---
+.venv/
+venv/
+env/
+
+# --- Caches Python et outils ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Filet de sécurité : fichiers lourds ou binaires, où qu'ils soient ---
+*.joblib
+*.pkl
+*.parquet
+*.npy
+*.npz
+*.csv.gz
+
+# --- Secrets et identifiants ---
+.env
+kaggle.json
+
+# --- Système et éditeurs ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Sorties d'outils de ML (si vous les utilisez un jour) ---
+catboost_info/
+lightning_logs/
+mlruns/
+wandb/

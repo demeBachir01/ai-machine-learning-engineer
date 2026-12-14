@@ -1,0 +1,6 @@
+modele,roc_auc,pr_auc,temps_s
+LightGBM,0.7715,0.2576,10.4
+XGBoost,0.7703,0.2562,8.8
+Random Forest,0.7546,0.2325,24.9
+Régression logistique,0.7477,0.2266,193.7
+Decision Tree,0.724,0.1946,7.6

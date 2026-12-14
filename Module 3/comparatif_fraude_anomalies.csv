@@ -1,0 +1,4 @@
+modele,pr_auc,roc_auc
+Isolation Forest,0.212,0.9404
+Local Outlier Factor,0.0721,0.849
+One-Class SVM,0.152,0.9321
